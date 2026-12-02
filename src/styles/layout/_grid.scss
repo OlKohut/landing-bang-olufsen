@@ -1,0 +1,6 @@
+// Модульна сітка: 2 / 6 / 12 колонок (змінні задає base/_root.scss)
+.l-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  column-gap: var(--gutter);
+}

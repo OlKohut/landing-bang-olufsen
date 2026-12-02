@@ -1,8 +1,10 @@
 @use '../abstracts' as *;
 
-.container {
+// Контейнер: max-width 1260 і margin з сітки.
+// На 1260 контент = 1260 - 2 * 120 = 1020px
+.l-container {
   width: 100%;
-  max-width: calc(#{rem(1100)} + 2 * var(--side));
+  max-width: $container-max;
   margin-inline: auto;
-  padding-inline: var(--side);
+  padding-inline: var(--margin);
 }
