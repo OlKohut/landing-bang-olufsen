@@ -23,7 +23,7 @@
 }
 
 // Кільце фокуса (з параметрами за замовчуванням)
-@mixin focus-ring($color: var(--color-teal), $offset: 2px) {
+@mixin focus-ring($color: var(--color-orange), $offset: 2px) {
   outline: 2px solid $color;
   outline-offset: $offset;
 }
@@ -33,4 +33,13 @@
   flex-direction: $direction;
   align-items: center;
   justify-content: center;
+}
+
+// Змінні сітки для брейкпоінта з мапи $grid
+@mixin grid-vars($bp) {
+  $config: map.get($grid, $bp);
+
+  --cols: #{map.get($config, columns)};
+  --gutter: #{map.get($config, gutter)};
+  --margin: #{map.get($config, margin)};
 }
