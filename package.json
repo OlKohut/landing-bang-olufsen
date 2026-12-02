@@ -8,7 +8,6 @@
     "build": "vite build",
     "preview": "vite preview",
     "images": "node scripts/images.js",
-    "images:placeholders": "node scripts/make-placeholders.js",
     "format": "prettier --write .",
     "lint:format": "prettier --check .",
     "lint:styles": "stylelint \"src/**/*.scss\"",
