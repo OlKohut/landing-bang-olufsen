@@ -1,0 +1,16 @@
+@use '../utils' as *;
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: rem(40);
+  padding: 0 rem(14);
+  color: var(--color-white);
+  background: transparent;
+  border: 1px solid #55555a;
+  outline: 0;
+
+  &:focus {
+    border-color: var(--color-teal);
+  }
+}

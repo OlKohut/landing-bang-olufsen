@@ -1,0 +1,21 @@
+@use '../utils' as *;
+
+.socials {
+  display: flex;
+  gap: rem(8);
+
+  &__link {
+    @include flex-center;
+
+    width: rem(28);
+    height: rem(28);
+    font: 700 rem(11) / 1 var(--font-body);
+    color: var(--color-white);
+    background: var(--color-accent);
+    border-radius: 50%;
+
+    &:hover {
+      background: var(--color-teal);
+    }
+  }
+}

@@ -1,0 +1,24 @@
+footer.footer
+  .container
+    .footer__top
+      form#subscribe.subscribe(novalidate)
+        h2.subscribe__title Subscribe
+        .subscribe__row
+          label.sr(for='email') Email
+          input#email.input(type='email', name='email', placeholder='Your email', required)
+          +btn('Subscribe', '#', false)(type='submit')
+        p.subscribe__error(role='alert') Please enter a valid email address.
+        p.subscribe__success(role='status', hidden) Thank you for subscribing!
+      .footer__links
+        each column in footerColumns
+          div
+            h2.footer__title= column.title
+            ul.footer__list
+              each link in column.links
+                li.footer__item
+                  a.footer__link(href='#')= link
+    .footer__bottom
+      p.footer__copy © 2026 Keepsake. All rights reserved.
+      +socials(socials)
+a.up(href='#top', aria-label='Back to top')
+  span(aria-hidden='true') ↑

@@ -1,0 +1,36 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+// Mobile first: усередині лише min-width
+@mixin mq($bp) {
+  @if not map.has-key($breakpoints, $bp) {
+    @error 'Невідомий брейкпоінт: #{$bp}. Доступні: #{map.keys($breakpoints)}';
+  }
+
+  @media (min-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+// Прихований візуально, але доступний для скрінрідерів
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+// Кільце фокуса (з параметрами за замовчуванням)
+@mixin focus-ring($color: var(--color-teal), $offset: 2px) {
+  outline: 2px solid $color;
+  outline-offset: $offset;
+}
+
+@mixin flex-center($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  align-items: center;
+  justify-content: center;
+}

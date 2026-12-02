@@ -1,0 +1,12 @@
+@use '../utils' as *;
+
+.avatar {
+  @include flex-center;
+
+  width: rem(48);
+  height: rem(48);
+  font: 400 rem(16) / 1 var(--font-head);
+  color: var(--color-white);
+  background: var(--color-teal);
+  border-radius: 50%;
+}

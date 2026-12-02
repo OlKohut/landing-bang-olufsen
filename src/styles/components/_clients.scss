@@ -1,0 +1,27 @@
+@use '../utils' as *;
+
+.clients {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: rem(32);
+  }
+
+  &__item {
+    flex: 0 0 50%;
+    padding: rem(18) rem(8);
+    font: 700 rem(18) / 1 var(--font-head);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--color-muted);
+
+    @include mq(md) {
+      flex-basis: 33.333%;
+    }
+
+    @include mq(lg) {
+      flex-basis: 16.666%;
+    }
+  }
+}

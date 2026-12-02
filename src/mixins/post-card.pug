@@ -1,0 +1,8 @@
+mixin post-card(post)
+  article.post&attributes(attributes)
+    +picture(post.image, post.title, 400, 400, '(min-width: 768px) 150px, 96px').post__img
+    .post__body
+      p.post__meta #{ post.date } / #{ post.category }
+      h3.post__title= post.title
+      p.post__text= post.text
+      a.link(href='#') Read more

@@ -1,0 +1,15 @@
+@use '../utils' as *;
+
+.link {
+  display: inline-block;
+  margin-top: rem(6);
+  font: 400 rem(12) / 1 var(--font-head);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-accent);
+
+  &:hover {
+    color: var(--color-accent-hover);
+    text-decoration: underline;
+  }
+}

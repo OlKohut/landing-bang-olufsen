@@ -1,0 +1,19 @@
+@use '../utils' as *;
+
+.up {
+  @include flex-center;
+
+  position: fixed;
+  right: rem(16);
+  bottom: rem(16);
+  z-index: 90;
+  width: rem(44);
+  height: rem(44);
+  color: var(--color-white);
+  background: var(--color-accent);
+  border-radius: 50%;
+
+  &:hover {
+    background: var(--color-accent-hover);
+  }
+}

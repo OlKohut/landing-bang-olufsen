@@ -1,0 +1,7 @@
+section#journal.section.journal
+  .container
+    h2.section-title From the journal
+    ul.journal__list
+      each post in posts
+        li.journal__item
+          +post-card(post)

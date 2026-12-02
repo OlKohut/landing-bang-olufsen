@@ -1,0 +1,13 @@
+mixin btn(text, href = '#', modifier)
+  - const cls = ['btn'];
+  - if (modifier) cls.push(`btn--${modifier}`);
+  if attributes.type
+    button(class=cls)&attributes(attributes)
+      if block
+        block
+      = text
+  else
+    a(class=cls, href=href)&attributes(attributes)
+      if block
+        block
+      = text
