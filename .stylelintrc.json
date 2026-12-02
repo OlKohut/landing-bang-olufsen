@@ -11,5 +11,13 @@
     "max-nesting-depth": 3,
     "selector-max-id": 0,
     "declaration-no-important": true
-  }
+  },
+  "overrides": [
+    {
+      "files": ["src/styles/base/**/*.scss"],
+      "rules": {
+        "selector-max-class": [0, { "message": "У base/ не може бути класів (SMACSS)" }]
+      }
+    }
+  ]
 }
