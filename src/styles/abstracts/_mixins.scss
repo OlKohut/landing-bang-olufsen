@@ -43,3 +43,8 @@
   --gutter: #{map.get($config, gutter)};
   --margin: #{map.get($config, margin)};
 }
+
+// Ширина елемента в колонках сітки .l-grid
+@mixin span($cols) {
+  grid-column: span $cols;
+}
