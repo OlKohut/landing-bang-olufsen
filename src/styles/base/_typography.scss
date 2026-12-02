@@ -1,17 +1,11 @@
 @use '../abstracts' as *;
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: rem(70);
-}
-
 body {
-  padding-top: var(--header-h);
-  overflow-x: hidden;
   font-family: var(--font-body);
   font-size: rem(14);
-  line-height: rem(22);
-  color: var(--color-text);
+  line-height: 1.5;
+  color: var(--color-dark);
+  background-color: var(--color-white);
 }
 
 :focus-visible {
