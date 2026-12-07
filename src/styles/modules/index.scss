@@ -1,1 +1,5 @@
 // Один BEM-блок = один partial. Підключення: @forward 'назва-блоку';
+@forward 'logo';
+@forward 'phone-link';
+@forward 'burger';
+@forward 'nav';

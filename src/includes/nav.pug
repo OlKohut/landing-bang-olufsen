@@ -1,0 +1,21 @@
+.nav
+  input#nav-toggle.nav__toggle(type='checkbox', aria-label='Toggle menu')
+  .nav__panel
+    .nav__bar.l-container
+      a.logo(href='#top', aria-label='Bang & Olufsen')
+        img.logo__img(
+          src='/src/assets/icons/logo.png',
+          alt='Bang & Olufsen',
+          width='228',
+          height='19'
+        )
+      label.nav__close(for='nav-toggle', aria-label='Close menu')
+        include ../assets/icons/close.svg
+    .nav__body.l-container
+      ul.nav__list
+        li.nav__item: a.nav__link(href='#recommended') Recommended
+        li.nav__item: a.nav__link(href='#categories') Categories
+        li.nav__item: a.nav__link(href='#about') About Us
+        li.nav__item: a.nav__link(href='#contacts') Contact Us
+      a.nav__phone(href='tel:+123455555555') +1 234 5555-55-55
+      a.nav__order(href='tel:+123455555555') Call to order

@@ -1,0 +1,97 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.nav {
+  // Чекбокс прихований візуально, але лишається в потоці для :checked і клавіатури
+  &__toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__panel {
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    overflow-y: auto;
+    background-color: map.get($colors, 'surface');
+    color: map.get($colors, 'text');
+    visibility: hidden;
+    opacity: 0;
+    transition:
+      opacity 0.2s ease,
+      visibility 0.2s ease;
+  }
+
+  &__toggle:checked ~ &__panel {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 24px;
+
+    @include mq(md) {
+      padding-block: 36px;
+    }
+  }
+
+  &__close {
+    display: flex;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+
+  &__body {
+    padding-block-start: 48px;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__link {
+    font-size: 22px; // TODO: звірити в Dev Mode (крок між пунктами в макеті 54px)
+    font-weight: 600;
+    line-height: 30px;
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+  }
+
+  &__phone,
+  &__order {
+    display: block;
+    font-size: 12px; // TODO: Dev Mode
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: inherit;
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  &__phone {
+    margin-block-start: 48px;
+  }
+
+  &__order {
+    width: fit-content;
+    margin-block-start: 16px;
+    border-bottom: 1px solid currentcolor;
+  }
+}
