@@ -26,12 +26,15 @@ $container-max: 1260px;
 
 // Кольори (орієнтовні, звіримо з Dev Mode)
 $colors: (
-  'orange': #ea8e3e,
-  'dark': #1c2128,
+  'orange': #f98921,
+  'dark': #1b2129,
   'black': #020810,
   'surface': #f9f9f9,
-  'cream': #fcfaf0,
+  'cream': #fcfaef,
   'white': #fff,
+  'text': #191919,
+  'muted': #7e7e83,
+  'label': #9393a3,
 );
 
 // Шрифт: Manrope (підтвердимо в Dev Mode)
