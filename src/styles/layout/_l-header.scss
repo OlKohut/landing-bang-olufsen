@@ -1,0 +1,27 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+// Шапка поверх hero. Вертикальні відступи: 320 ≈ 24px, від 744 = 36px (звірити в pixel perfect)
+.l-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 10;
+  color: map.get($colors, 'text');
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block: 24px;
+
+    @include mq(md) {
+      padding-block: 36px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+}

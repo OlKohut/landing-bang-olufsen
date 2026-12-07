@@ -1,0 +1,19 @@
+header.l-header
+  .l-header__inner.l-container
+    a.logo(href='#top', aria-label='Bang & Olufsen')
+      img.logo__img(
+        src='/src/assets/icons/logo.png',
+        alt='Bang & Olufsen',
+        width='228',
+        height='19'
+      )
+    .l-header__actions
+      a.phone-link(href='tel:+123455555555', aria-label='Call us')
+        span.phone-link__number +1 234 5555-55-55
+        span.phone-link__icon
+          include ../assets/icons/phone.svg
+      label.burger(for='nav-toggle', aria-label='Open menu')
+        span.burger__icon.burger__icon--default
+          include ../assets/icons/burger.svg
+        span.burger__icon.burger__icon--hover
+          include ../assets/icons/burger-hover.svg
