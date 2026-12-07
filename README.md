@@ -1,8 +1,10 @@
 # Keepsake — landing page (Vite + Pug + SCSS)
 
-Адаптивний лендінг дизайн-агенції Keepsake. Лабораторна робота №9: той самий дизайн, що й у lab-07 (завдання 4), але з професійним робочим процесом: Pug, модульний SCSS, PostCSS, оптимізовані зображення, лінтери та Git hooks.
+# Bang & Olufsen — landing page (Vite + Pug + SCSS)
 
-**Демо:** https://olkohut.github.io/landing-keepsake-vite/
+Адаптивний лендінг за макетом Figma Bang & Olufsen. Лабораторна робота №10: BEM + SMACSS, CSS Grid, без JavaScript.
+
+**Демо:** https://olkohut.github.io/landing-bang-olufsen/
 
 ## Вимоги до середовища
 
