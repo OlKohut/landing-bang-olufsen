@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+
+.burger {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+
+  &__icon {
+    display: flex;
+    width: 24px;
+    height: 24px;
+
+    &--hover {
+      display: none;
+    }
+  }
+
+  @media (hover: hover) {
+    &:hover &__icon--default {
+      display: none;
+    }
+
+    &:hover &__icon--hover {
+      display: flex;
+    }
+  }
+}

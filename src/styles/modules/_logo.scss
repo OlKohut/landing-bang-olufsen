@@ -1,0 +1,16 @@
+@use '../abstracts' as *;
+
+.logo {
+  display: block;
+  width: 152px;
+
+  @include mq(md) {
+    width: 228px;
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
