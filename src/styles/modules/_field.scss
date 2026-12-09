@@ -1,0 +1,52 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.field {
+  position: relative;
+
+  // мітка видима лише для скрінрідерів
+  &__label {
+    @include visually-hidden;
+  }
+
+  &__control {
+    display: block;
+    width: 100%;
+    height: map.get($field, height);
+    padding: 0 map.get($field, padding);
+    border: 1px solid transparent;
+    border-radius: map.get($field, radius);
+    background-color: map.get($colors, 'surface');
+    color: map.get($colors, 'dark');
+    font: inherit;
+    font-size: map.get($field, font-size);
+    transition: border-color 0.2s;
+
+    &::placeholder {
+      color: map.get($colors, 'muted');
+      opacity: 1;
+    }
+
+    // hover з макета: тонка рамка (колір оцінка, звір у Dev Mode)
+    &:hover {
+      border-color: map.get($colors, 'label');
+    }
+
+    // active-focus з макета: помаранчева рамка
+    &:focus-visible {
+      border-color: map.get($colors, 'orange');
+      outline: none;
+    }
+
+    // власний стан: некоректне значення після взаємодії
+    &:user-invalid {
+      border-color: map.get($colors, 'error');
+    }
+
+    &--textarea {
+      height: map.get($field, textarea-height);
+      padding-block: 14px;
+      resize: none;
+    }
+  }
+}

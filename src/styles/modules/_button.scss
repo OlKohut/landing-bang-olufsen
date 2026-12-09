@@ -33,4 +33,9 @@
     outline: 2px solid map.get($colors, 'orange');
     outline-offset: 2px;
   }
+
+  // кнопка на всю ширину контейнера (форма)
+  &--wide {
+    width: 100%;
+  }
 }
