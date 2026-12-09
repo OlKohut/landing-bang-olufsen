@@ -64,3 +64,35 @@ $hero: (
     offset: 64px,
   ),
 );
+
+// Секція з карток: відступи й розмір заголовка (виміряно з SVG, звіримо в Dev Mode)
+$section: (
+  base: (
+    padding: 64px,
+    title: 32px,
+    gap: 40px,
+  ),
+  md: (
+    padding: 120px,
+    title: 40px,
+    gap: 48px,
+  ),
+  lg: (
+    padding: 120px,
+    title: 48px,
+    gap: 48px,
+  ),
+);
+
+// Картка товару (виміряно з SVG, звіримо в Dev Mode)
+$product-card: (
+  radius: 4px,
+  title: 20px,
+  text: 16px,
+  text-line: 22px,
+  price: 16px,
+  gap-title: 24px,
+  gap-text: 8px,
+  gap-price: 8px,
+  gap-row: 48px,
+);
