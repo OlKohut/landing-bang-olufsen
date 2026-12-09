@@ -44,11 +44,11 @@
     line-height: 1;
 
     @include mq(md) {
-      font-size: map.get($hero, md, title);
+      object-position: 43% 50%;
     }
 
     @include mq(lg) {
-      font-size: map.get($hero, lg, title);
+      object-position: 50% 50%;
     }
   }
 }

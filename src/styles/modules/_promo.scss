@@ -7,13 +7,16 @@
     width: 100%;
     height: map.get($promo, base, image-height);
     object-fit: cover;
+    object-position: 50% 72%;
 
     @include mq(md) {
       height: map.get($promo, md, image-height);
+      object-position: 50% 70%;
     }
 
     @include mq(lg) {
       height: map.get($promo, lg, image-height);
+      object-position: 50% 79%;
     }
   }
 
