@@ -8,5 +8,15 @@ block header
   include ../includes/nav
 
 block content
+  include ../includes/picture
+
   main#top
-    h1 Bang & Olufsen
+    section.hero(aria-labelledby='hero-title')
+      +picture('hero', [400, 800, 1200, 1440, 2880], '100vw', '', 2880, 1620).hero__img(
+        fetchpriority='high'
+      )
+      .hero__inner.l-container
+        h1#hero-title.hero__title
+          | Your senses.
+          br
+          | Set free.
