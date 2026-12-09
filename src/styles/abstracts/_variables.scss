@@ -35,6 +35,7 @@ $colors: (
   'text': #191919,
   'muted': #7e7e83,
   'label': #9393a3,
+  'error': #c62828,
 );
 
 // Шрифт: Manrope (підтвердимо в Dev Mode)
@@ -155,4 +156,33 @@ $promo: (
   text: 16px,
   text-line: 22px,
   text-spacing: 0.15px,
+);
+
+// Поля форми (виміряно з макета)
+$field: (
+  height: 48px,
+  textarea-height: 148px,
+  radius: 8px,
+  padding: 16px,
+  gap: 16px,
+  font-size: 14px,
+);
+
+// Блок Contact us
+$contacts: (
+  base: (
+    padding: 64px,
+    title: 32px,
+    title-gap: 48px,
+    info-gap: 48px,
+  ),
+  md: (
+    padding: 120px,
+    title: 40px,
+    title-gap: 56px,
+    info-gap: 80px,
+  ),
+  lg: (
+    title: 48px,
+  ),
 );
