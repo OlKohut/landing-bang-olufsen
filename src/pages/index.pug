@@ -66,3 +66,17 @@ block content
               ).category__img(loading='lazy')
               h3.category__title= category.title
         a.button(href='#') View all
+
+    section.promo(aria-labelledby='promo-title')
+      +picture(
+        'promo-timeless',
+        [400, 800, 1200, 1440],
+        '100vw',
+        'Beosystem limited edition music system on a wooden cabinet',
+        1440,
+        1440,
+      ).promo__img(loading='lazy')
+      .promo__body
+        .l-container.promo__inner
+          h2#promo-title.promo__title Timeless, for 50 years and counting
+          p.promo__text Bang & Olufsen is expanding its Recreated Classics Program with the launch of Beosystems – a limited edition music system that transcends time by bridging the gap between one of our iconic designs from 1972 and today’s cutting-edge digital technology.
