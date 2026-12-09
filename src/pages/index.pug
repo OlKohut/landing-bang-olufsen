@@ -80,3 +80,53 @@ block content
         .l-container.promo__inner
           h2#promo-title.promo__title Timeless, for 50 years and counting
           p.promo__text Bang & Olufsen is expanding its Recreated Classics Program with the launch of Beosystems – a limited edition music system that transcends time by bridging the gap between one of our iconic designs from 1972 and today’s cutting-edge digital technology.
+
+  footer#contacts.contacts
+    .l-container
+      .l-grid
+        h2#contacts-title.contacts__title Contact us
+        form.contacts__form(action='#', method='post', aria-labelledby='contacts-title')
+          .field
+            label.field__label(for='contact-name') Name
+            input#contact-name.field__control(
+              type='text',
+              name='name',
+              placeholder='Name',
+              autocomplete='name',
+              required
+            )
+          .field
+            label.field__label(for='contact-email') Email
+            input#contact-email.field__control(
+              type='email',
+              name='email',
+              placeholder='Email',
+              autocomplete='email',
+              required
+            )
+          .field
+            label.field__label(for='contact-message') Message
+            textarea#contact-message.field__control.field__control--textarea(
+              name='message',
+              placeholder='Message',
+              required
+            )
+          button.button.button--wide.contacts__submit(type='submit') Send
+        address.contacts__info
+          dl.contacts__list
+            .contacts__item
+              dt.contacts__term Phone
+              dd.contacts__value
+                a.contacts__link(href='tel:+123455555555') +1 234 5555-55-55
+            .contacts__item
+              dt.contacts__term Email
+              dd.contacts__value
+                a.contacts__link(href='mailto:hello@bang&olufsen.com') hello@bang&amp;olufsen.com
+            .contacts__item
+              dt.contacts__term Address
+              dd.contacts__value
+                | 400 first ave.
+                br
+                | suite 700
+                br
+                | Minneapolis, MN 55401
