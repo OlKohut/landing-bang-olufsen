@@ -15,9 +15,22 @@
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
+  transition: background-color 0.2s;
 
   @include mq(lg) {
     width: 324px;
-    margin-inline: auto;
+  }
+
+  &:hover {
+    background-color: map.get($colors, 'dark');
+  }
+
+  &:active {
+    background-color: map.get($colors, 'black');
+  }
+
+  &:focus-visible {
+    outline: 2px solid map.get($colors, 'orange');
+    outline-offset: 2px;
   }
 }

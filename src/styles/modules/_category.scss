@@ -52,8 +52,9 @@
   }
 
   &__title {
-    grid-column: 1;
+    grid-column: 1 / -1;
     margin: map.get($category, base, title-gap) 0 0;
+    color: map.get($colors, 'dark');
     font-size: map.get($category, base, title);
     font-weight: 700;
     line-height: map.get($category, base, title-line);
