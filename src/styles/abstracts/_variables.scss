@@ -101,3 +101,29 @@ $product-card: (
   gap-col: 24px,
   text-max: 275px,
 );
+
+// Категорії: розмір фото, підпис, відступи (виміряно з SVG, звіримо в Dev Mode)
+$category: (
+  base: (
+    image-ratio: 1,
+    title: 18px,
+    row-gap: 81px,
+  ),
+  md: (
+    image-ratio: 288 / 184,
+    title: 24px,
+    row-gap: 106px,
+  ),
+  lg: (
+    image-ratio: 498 / 324,
+    title: 24px,
+    row-gap: 106px,
+  ),
+);
+
+// Кнопка (виміряно з SVG)
+$button: (
+  height: 56px,
+  radius: 8px,
+  font-size: 16px,
+);
