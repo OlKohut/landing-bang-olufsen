@@ -21,7 +21,7 @@ block content
           br
           | Set free.
 
-    section.section(aria-labelledby='recommended-title')
+    section#recommended.section(aria-labelledby='recommended-title')
       .l-container
         h2#recommended-title.section__title Recommended
         - const sizes = '(min-width: 1260px) 324px, (min-width: 744px) 600px, calc(100vw - 40px)';
@@ -37,7 +37,7 @@ block content
                 p.product-card__text= product.text
                 p.product-card__price= product.price
 
-    section.section(aria-labelledby='pick-title')
+    section#categories.section(aria-labelledby='pick-title')
       .l-container
         h2#pick-title.section__title
           | Sound. Vision.
@@ -67,7 +67,7 @@ block content
               h3.category__title= category.title
         a.button(href='#') View all
 
-    section.promo(aria-labelledby='promo-title')
+    section#about.promo(aria-labelledby='promo-title')
       +picture(
         'promo-timeless',
         [400, 800, 1200, 1440],
