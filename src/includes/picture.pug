@@ -1,0 +1,15 @@
+//- +picture(назва, [ширини], sizes, alt, width, height)(class='…')
+mixin picture(name, widths, sizes, alt, width, height)
+  - const dir = '/src/assets/images/';
+  - const set = (ext) => widths.map((w) => `${dir}${name}-${w}.${ext} ${w}w`).join(', ');
+  picture
+    source(type='image/avif', srcset=set('avif'), sizes=sizes)
+    source(type='image/webp', srcset=set('webp'), sizes=sizes)
+    img(
+      src=`${dir}${name}-${widths[1]}.jpg`,
+      srcset=set('jpg'),
+      sizes=sizes,
+      alt=alt,
+      width=width,
+      height=height
+    )&attributes(attributes)
