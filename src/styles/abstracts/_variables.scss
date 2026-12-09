@@ -112,14 +112,14 @@ $category: (
     row-gap: 81px,
   ),
   md: (
-    image-ratio: 288 / 184,
+    image-ratio: calc(288 / 184),
     title: 24px,
     title-line: 34px,
     title-gap: 16px,
     row-gap: 106px,
   ),
   lg: (
-    image-ratio: 498 / 324,
+    image-ratio: calc(498 / 324),
     title: 24px,
     title-line: 34px,
     title-gap: 16px,

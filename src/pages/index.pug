@@ -43,21 +43,26 @@ block content
           | Sound. Vision.
           br
           | It’s your pick.
-        - const sizes = '(min-width: 1260px) 498px, (min-width: 744px) 288px, calc(50vw - 20px)';
+        - const categorySizes = '(min-width: 1260px) 498px, (min-width: 744px) 288px, calc(50vw - 20px)';
         - const categories = [{ slug: 'portable-speakers', title: 'Portable speakers' }, { slug: 'earphones', title: 'Earphones' }, { slug: 'smart-home', title: 'Smart Home' }]
         ul.category-list
           each category in categories
             li.category
               +picture(
-                `category-${category.slug}-1`,
+                'category-' + category.slug + '-1',
                 [400, 800, 1200],
-                sizes,
+                categorySizes,
                 category.title,
                 1200,
                 1200,
               ).category__img(loading='lazy')
-              +picture(`category-${category.slug}-2`, [400, 800, 1200], sizes, '', 1200, 1200).category__img(
-                loading='lazy'
-              )
+              +picture(
+                'category-' + category.slug + '-2',
+                [400, 800, 1200],
+                categorySizes,
+                '',
+                1200,
+                1200,
+              ).category__img(loading='lazy')
               h3.category__title= category.title
         a.button(href='#') View all
