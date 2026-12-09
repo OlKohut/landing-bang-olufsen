@@ -1,0 +1,76 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.promo {
+  &__img {
+    display: block;
+    width: 100%;
+    height: map.get($promo, base, image-height);
+    object-fit: cover;
+
+    @include mq(md) {
+      height: map.get($promo, md, image-height);
+    }
+
+    @include mq(lg) {
+      height: map.get($promo, lg, image-height);
+    }
+  }
+
+  &__body {
+    padding-block: map.get($promo, base, padding);
+    background-color: map.get($colors, 'cream');
+    color: map.get($colors, 'dark');
+
+    @include mq(md) {
+      padding-block: map.get($promo, md, padding);
+    }
+  }
+
+  &__inner {
+    display: grid;
+    gap: map.get($promo, base, gap);
+
+    @include mq(md) {
+      grid-template-columns: repeat(6, 1fr);
+      column-gap: map.get($grid, md, gutter);
+    }
+
+    @include mq(lg) {
+      grid-template-columns: repeat(12, 1fr);
+      column-gap: map.get($grid, lg, gutter);
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-size: map.get($promo, base, title);
+    font-weight: 700;
+    line-height: 1;
+
+    @include mq(md) {
+      grid-column: 1 / 4;
+      font-size: map.get($promo, md, title);
+    }
+
+    @include mq(lg) {
+      grid-column: 1 / 7;
+      font-size: map.get($promo, lg, title);
+    }
+  }
+
+  &__text {
+    margin: 0;
+    font-size: map.get($promo, text);
+    line-height: map.get($promo, text-line);
+    letter-spacing: map.get($promo, text-spacing);
+
+    @include mq(md) {
+      grid-column: 4 / 7;
+    }
+
+    @include mq(lg) {
+      grid-column: 8 / 13;
+    }
+  }
+}
