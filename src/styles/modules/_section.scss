@@ -8,6 +8,11 @@
     padding-block: map.get($section, md, padding);
   }
 
+  // між сусідніми секціями відступи не складаються (в макеті між ними один відступ)
+  & + & {
+    padding-block-start: 0;
+  }
+
   &__title {
     margin: 0 0 map.get($section, base, gap);
     font-size: map.get($section, base, title);
