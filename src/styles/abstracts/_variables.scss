@@ -45,3 +45,22 @@ $fonts: (
     sans-serif,
   ),
 );
+
+// Hero з фреймів макета: висота, розмір заголовка, відступ знизу
+$hero: (
+  base: (
+    height: 568px,
+    title: 36px,
+    offset: 40px,
+  ),
+  md: (
+    height: 993px,
+    title: 48px,
+    offset: 64px,
+  ),
+  lg: (
+    height: 720px,
+    title: 56px,
+    offset: 64px,
+  ),
+);
