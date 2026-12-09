@@ -36,3 +36,23 @@ block content
                 h3.product-card__title= product.name
                 p.product-card__text= product.text
                 p.product-card__price= product.price
+
+    section.section(aria-labelledby='pick-title')
+      .l-container
+        h2#pick-title.section__title
+          | Sound. Vision.
+          br
+          | It’s your pick.
+        - const sizes = '(min-width: 1260px) 498px, (min-width: 744px) 288px, calc(50vw - 20px)';
+        - const categories = [{ slug: 'portable-speakers', title: 'Portable speakers' }, { slug: 'earphones', title: 'Earphones' }, { slug: 'smart-home', title: 'Smart Home' }]
+        ul.category-list
+          each category in categories
+            li.category
+              +picture(`category-${category.slug}-1`, [1200], sizes, category.title, 1200, 780).category__img(
+                loading='lazy'
+              )
+              +picture(`category-${category.slug}-2`, [1200], sizes, '', 1200, 780).category__img(
+                loading='lazy'
+              )
+              h3.category__title= category.title
+        a.button(href='#') View all
