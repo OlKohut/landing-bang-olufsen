@@ -1,0 +1,94 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.contacts {
+  padding-block: map.get($contacts, base, padding);
+  color: map.get($colors, 'dark');
+
+  @include mq(md) {
+    padding-block: map.get($contacts, md, padding);
+  }
+
+  &__title {
+    grid-column: 1 / -1;
+    margin: 0 0 map.get($contacts, base, title-gap);
+    font-size: map.get($contacts, base, title);
+    font-weight: 700;
+    line-height: 1;
+
+    @include mq(md) {
+      margin-block-end: map.get($contacts, md, title-gap);
+      font-size: map.get($contacts, md, title);
+    }
+
+    @include mq(lg) {
+      font-size: map.get($contacts, lg, title);
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1 / -1;
+    gap: map.get($field, gap);
+
+    @include mq(lg) {
+      grid-column: 1 / 7;
+    }
+  }
+
+  // 16 (gap) + 16 = 32 між textarea і кнопкою
+  &__submit {
+    margin-block-start: map.get($field, gap);
+  }
+
+  &__info {
+    grid-column: 1 / -1;
+    margin-block-start: map.get($contacts, base, info-gap);
+    font-style: normal;
+
+    @include mq(md) {
+      margin-block-start: map.get($contacts, md, info-gap);
+    }
+
+    @include mq(lg) {
+      grid-column: 8 / 13;
+      grid-row: 2;
+      margin-block-start: 0;
+    }
+  }
+
+  &__list {
+    margin: 0;
+  }
+
+  &__item:not(:last-child) {
+    margin-block-end: 24px;
+  }
+
+  &__term {
+    color: map.get($colors, 'label');
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  &__value {
+    margin: 8px 0 0;
+    color: map.get($colors, 'text');
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  &__link {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+}
