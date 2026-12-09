@@ -1,0 +1,56 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.product-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: map.get($product-card, gap-row, base) map.get($product-card, gap-col);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include mq(md) {
+    row-gap: map.get($product-card, gap-row, md);
+  }
+
+  @include mq(lg) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.product-card {
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: map.get($product-card, radius);
+    background-color: map.get($colors, 'surface');
+  }
+
+  &__title {
+    margin: map.get($product-card, gap-title) 0 0;
+    font-size: map.get($product-card, title);
+    font-weight: 700;
+    line-height: map.get($product-card, title-line);
+    text-transform: uppercase;
+  }
+
+  &__text {
+    margin: map.get($product-card, gap-text) 0 0;
+    font-size: map.get($product-card, text);
+    line-height: map.get($product-card, text-line);
+
+    @include mq(lg) {
+      max-width: map.get($product-card, text-max);
+    }
+  }
+
+  &__price {
+    margin: map.get($product-card, gap-price) 0 0;
+    font-size: map.get($product-card, price);
+    font-weight: 700;
+    line-height: map.get($product-card, price-line);
+  }
+}

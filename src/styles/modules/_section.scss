@@ -1,0 +1,27 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+.section {
+  padding-block: map.get($section, base, padding);
+
+  @include mq(md) {
+    padding-block: map.get($section, md, padding);
+  }
+
+  &__title {
+    margin: 0 0 map.get($section, base, gap);
+    font-size: map.get($section, base, title);
+    font-weight: 700;
+    line-height: 1;
+
+    @include mq(md) {
+      margin-block-end: map.get($section, md, gap);
+      font-size: map.get($section, md, title);
+    }
+
+    @include mq(lg) {
+      margin-block-end: map.get($section, lg, gap);
+      font-size: map.get($section, lg, title);
+    }
+  }
+}
