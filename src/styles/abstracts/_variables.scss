@@ -107,7 +107,23 @@ $category: (
   base: (
     image-ratio: 1,
     title: 18px,
+    title-line: 24px,
+    title-gap: 16px,
     row-gap: 81px,
+  ),
+  md: (
+    image-ratio: 288 / 184,
+    title: 24px,
+    title-line: 32px,
+    title-gap: 24px,
+    row-gap: 106px,
+  ),
+  lg: (
+    image-ratio: 498 / 324,
+    title: 24px,
+    title-line: 32px,
+    title-gap: 24px,
+    row-gap: 106px,
   ),
   md: (
     image-ratio: 288 / 184,
