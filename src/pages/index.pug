@@ -20,3 +20,19 @@ block content
           | Your senses.
           br
           | Set free.
+
+    section.section(aria-labelledby='recommended-title')
+      .l-container
+        h2#recommended-title.section__title Recommended
+        - const sizes = '(min-width: 1260px) 324px, (min-width: 744px) 600px, calc(100vw - 40px)';
+        - const products = [{ image: 'product-beosound-a5', name: 'Beosound A5', alt: 'Beosound A5 portable speaker', text: 'Huge sound anywhere – in the home or outdoors. Beosound A5 is a Wi-Fi and Bluetooth speaker with long-lasting battery and wireless charging built in.', price: '$ 1299.00' }, { image: 'product-beoplay-hx', name: 'Beoplay HX', alt: 'Beoplay HX wireless headphones', text: 'Wireless noise-cancelling headphones. Listen in comfort whether you’re on a call, working from home or taking a moment for yourself.', price: '$ 499.00' }, { image: 'product-beosound-theatre', name: 'Beosound Theatre', alt: 'Beosound Theatre soundbar', text: 'Four patent-pending acoustic innovations in one sleek soundbar envelop you in sound from every angle. Made to fit any TV, and last for generations.', price: '$ 3199.00' }]
+        ul.product-list
+          each product in products
+            li
+              article.product-card
+                +picture(product.image, [1200], sizes, product.alt, 1200, 1200).product-card__img(
+                  loading='lazy'
+                )
+                h3.product-card__title= product.name
+                p.product-card__text= product.text
+                p.product-card__price= product.price
