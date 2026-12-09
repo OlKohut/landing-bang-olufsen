@@ -133,3 +133,26 @@ $button: (
   radius: 8px,
   font-size: 16px,
 );
+
+// Промо-блок: фото + кремовий блок з текстом (виміряно з макета)
+$promo: (
+  base: (
+    image-height: 200px,
+    padding: 48px,
+    title: 32px,
+    gap: 24px,
+  ),
+  md: (
+    image-height: 400px,
+    padding: 120px,
+    title: 40px,
+  ),
+  lg: (
+    image-height: 460px,
+    padding: 120px,
+    title: 48px,
+  ),
+  text: 16px,
+  text-line: 22px,
+  text-spacing: 0.15px,
+);
