@@ -85,7 +85,7 @@ $section: (
 );
 $product-card: (
   radius: 4px,
-  title: 20px,
+  title: 18px,
   title-line: 24px,
   text: 16px,
   text-line: 22px,
@@ -93,11 +93,11 @@ $product-card: (
   price-line: 24px,
   gap-title: 24px,
   gap-text: 8px,
-  gap-price: 8px,
+  gap-price: 11px,
   gap-row: (
     base: 40px,
     md: 56px,
   ),
   gap-col: 24px,
-  text-max: 284px,
+  text-max: 275px,
 );
