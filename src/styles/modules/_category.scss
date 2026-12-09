@@ -1,0 +1,67 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+// Відстань від низу фото до наступного ряду мінус висота підпису
+@function category-gap($bp) {
+  $caption: map.get($category, $bp, title-gap) + map.get($category, $bp, title-line);
+
+  @return map.get($category, $bp, row-gap) - $caption;
+}
+
+.category-list {
+  display: grid;
+  row-gap: category-gap(base);
+  margin: 0 0 category-gap(base);
+  padding: 0;
+  list-style: none;
+
+  @include mq(md) {
+    row-gap: category-gap(md);
+    margin-block-end: category-gap(md);
+  }
+
+  @include mq(lg) {
+    row-gap: category-gap(lg);
+    margin-block-end: category-gap(lg);
+  }
+}
+
+.category {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: map.get($grid, base, gutter);
+
+  @include mq(md) {
+    column-gap: map.get($grid, md, gutter);
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: map.get($category, base, image-ratio);
+    object-fit: cover;
+
+    @include mq(md) {
+      aspect-ratio: map.get($category, md, image-ratio);
+    }
+
+    @include mq(lg) {
+      aspect-ratio: map.get($category, lg, image-ratio);
+    }
+  }
+
+  &__title {
+    grid-column: 1;
+    margin: map.get($category, base, title-gap) 0 0;
+    font-size: map.get($category, base, title);
+    font-weight: 700;
+    line-height: map.get($category, base, title-line);
+
+    @include mq(md) {
+      margin-block-start: map.get($category, md, title-gap);
+      font-size: map.get($category, md, title);
+      line-height: map.get($category, md, title-line);
+    }
+  }
+}
