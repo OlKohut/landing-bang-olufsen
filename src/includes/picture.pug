@@ -2,11 +2,12 @@
 mixin picture(name, widths, sizes, alt, width, height)
   - const dir = '/src/assets/images/';
   - const set = (ext) => widths.map((w) => `${dir}${name}-${w}.${ext} ${w}w`).join(', ');
+  - const fallback = widths[Math.min(1, widths.length - 1)];
   picture
     source(type='image/avif', srcset=set('avif'), sizes=sizes)
     source(type='image/webp', srcset=set('webp'), sizes=sizes)
     img(
-      src=`${dir}${name}-${widths[1]}.jpg`,
+      src=`${dir}${name}-${fallback}.jpg`,
       srcset=set('jpg'),
       sizes=sizes,
       alt=alt,
