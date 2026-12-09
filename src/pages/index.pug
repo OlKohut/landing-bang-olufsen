@@ -48,10 +48,15 @@ block content
         ul.category-list
           each category in categories
             li.category
-              +picture(`category-${category.slug}-1`, [1200], sizes, category.title, 1200, 780).category__img(
-                loading='lazy'
-              )
-              +picture(`category-${category.slug}-2`, [1200], sizes, '', 1200, 780).category__img(
+              +picture(
+                `category-${category.slug}-1`,
+                [400, 800, 1200],
+                sizes,
+                category.title,
+                1200,
+                1200,
+              ).category__img(loading='lazy')
+              +picture(`category-${category.slug}-2`, [400, 800, 1200], sizes, '', 1200, 1200).category__img(
                 loading='lazy'
               )
               h3.category__title= category.title
