@@ -70,29 +70,34 @@ $section: (
   base: (
     padding: 64px,
     title: 32px,
-    gap: 40px,
+    gap: 48px,
   ),
   md: (
     padding: 120px,
     title: 40px,
-    gap: 48px,
+    gap: 56px,
   ),
   lg: (
     padding: 120px,
     title: 48px,
-    gap: 48px,
+    gap: 56px,
   ),
 );
-
-// Картка товару (виміряно з SVG, звіримо в Dev Mode)
 $product-card: (
   radius: 4px,
   title: 20px,
+  title-line: 24px,
   text: 16px,
   text-line: 22px,
   price: 16px,
+  price-line: 24px,
   gap-title: 24px,
   gap-text: 8px,
   gap-price: 8px,
-  gap-row: 48px,
+  gap-row: (
+    base: 40px,
+    md: 56px,
+  ),
+  gap-col: 24px,
+  text-max: 284px,
 );
