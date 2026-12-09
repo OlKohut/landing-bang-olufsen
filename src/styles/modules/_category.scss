@@ -40,7 +40,8 @@
     width: 100%;
     height: auto;
     aspect-ratio: map.get($category, base, image-ratio);
-    object-fit: cover;
+    background-color: map.get($colors, 'surface');
+    object-fit: contain;
 
     @include mq(md) {
       aspect-ratio: map.get($category, md, image-ratio);
