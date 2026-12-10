@@ -94,4 +94,8 @@
     margin-block-start: 16px;
     border-bottom: 1px solid currentcolor;
   }
+
+  &__close-text {
+    @include visually-hidden;
+  }
 }

@@ -25,4 +25,8 @@
       display: flex;
     }
   }
+
+  &__text {
+    @include visually-hidden;
+  }
 }
